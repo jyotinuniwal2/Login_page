@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: rgb(67, 11, 170);
+    text-decoration-line: none ;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    
+}
+.main-container{
+    height: 100%;
+    width: 100%;
+    background-image: url("image3.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+
+}
+.box{
+    height: 450px;
+    width: 400px;
+
+    border-radius: 20px;
+    border: 1px solid lightgray;
+    backdrop-filter: blur(10px);
+    box-shadow: 5px 5px 20px  darkviolet;
+
+}
+.login{
+    text-align: center;
+    margin: 25px;
+    font-size: 25px;
+}
+.user, .Pass{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 15px;
+
+    
+}
+#name, #ps{
+    margin-right: 160px;
+    font-size: 18px;
+}
+
+
+#username, #password{
+    font-size: 19px;
+    padding: 5px;
+    padding-left: 10px;
+    border-radius: 10px;
+    color: #e4dace;
+    background-color: rgba(94, 25, 121, 0.534);
+    cursor: pointer;
+    border: 1px solid rgba(94, 25, 121, 0.534);
+    animation: moving;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+@keyframes moving{
+    from{
+        background-color: rgba(94, 25, 121, 0.534);
+    }
+    to{
+        background-color: rgba(93, 69, 116, 0.562);
+    }
+}
+
+#username:focus, #password:focus{
+    outline: none;
+    box-shadow: 10px 10px 20px  rgba(87, 28, 114, 0.705);
+    transform: scale(1.03);
+    
+
+}
+
+/* #username{
+    transition-duration: 2s;
+} */
+
+/* #username:click{
+   box-shadow: 5px 5px 20px  darkviolet;
+
+} */
+
+.checkbox{
+    margin-left: 35px;
+    margin-bottom: 20px;
+
+}
+
+
+
+
+.btn{
+    text-align: center;
+    margin-bottom: 15px;
+    padding: 5px;
+    gap: 20px;
+ }
+ button{
+    font-size: 19px;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+    color: rgba(217, 199, 224, 0.993);
+    background-color: rgba(94, 25, 121, 0.623);
+    border: 2px solid rgba(94, 23, 122, 0.534); 
+    cursor:pointer;
+    transition: .3s;
+ }
+
+ button:hover{
+    background-color: rgba(158, 23, 211, 0.781);
+    transform: translatey(-2px);
+    box-shadow: 5px 5px 10px  rgba(87, 28, 114, 0.705);
+   
+
+ }
+ 
+
+ .forgot , .sign{
+    margin-left: 35px;
+    margin-bottom: 5px;
+ }
+
+ a{
+    color: rgba(94, 25, 121, 0.993) ;
+
+ }
+
+ a:hover{
+    text-decoration-line:underline;
+
+ }
